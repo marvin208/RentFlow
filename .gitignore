@@ -1,0 +1,15 @@
+backend/vendor/
+backend/.env
+backend/.env.*
+!backend/.env.example
+backend/storage/logs/
+backend/storage/app/private/
+backend/storage/framework/
+frontend/node_modules/
+frontend/dist/
+backups/
+*.sql
+*.zip
+.vscode/
+
+docs/print-reference/edge-profile-pdfjs/component_crx_cache/

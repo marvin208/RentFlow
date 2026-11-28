@@ -1,0 +1,5 @@
+2026/11/26-09:27:31.404 56d4 Creating DB C:\xampp\htdocs\RentFlow\docs\print-reference\edge-profile-pdfjs\Default\EdgeCoupons/coupons_data.db since it was missing.
+2026/11/26-09:27:31.420 56d4 Reusing MANIFEST C:\xampp\htdocs\RentFlow\docs\print-reference\edge-profile-pdfjs\Default\EdgeCoupons/coupons_data.db/MANIFEST-000001
+2026/11/26-09:27:31.819 2aec Level-0 table #5: started
+2026/11/26-09:27:31.826 2aec Level-0 table #5: 683273 bytes OK
+2026/11/26-09:27:31.829 2aec Delete type=0 #3

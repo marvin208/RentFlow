@@ -1,0 +1,2 @@
+docs/print-reference/edge-profile-pdfjs/component_crx_cache/** filter=lfs diff=lfs merge=lfs -text
+docs/print-reference/edge-profile-pdfjs*/component_crx_cache/** filter=lfs diff=lfs merge=lfs -text
