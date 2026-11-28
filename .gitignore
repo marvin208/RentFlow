@@ -13,3 +13,7 @@ backups/
 .vscode/
 
 docs/print-reference/edge-profile-pdfjs/component_crx_cache/
+
+docs/print-reference/edge-profile-pdfjs/component_crx_cache/
+docs/print-reference/edge-profile-pdfjs2/component_crx_cache/
+docs/print-reference/edge-profile-pdfjs3/component_crx_cache/
