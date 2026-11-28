@@ -76,7 +76,7 @@ MAIL_SCHEME=smtp
 MAIL_HOST=smtp.gmail.com
 MAIL_PORT=587
 MAIL_USERNAME=your-sender@gmail.com
-MAIL_PASSWORD=your-google-app-password
+MAIL_PASSWORD=your-app-password
 MAIL_FROM_ADDRESS=your-sender@gmail.com
 MAIL_FROM_NAME="${APP_NAME}"
 ```
